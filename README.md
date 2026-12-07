@@ -2,6 +2,10 @@
 
 # Laravel Go ActiveCampaign
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-activecampaign?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-activecampaign/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-activecampaign/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-activecampaign/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-activecampaign?style=flat-square)](LICENSE.md)
+
 ActiveCampaign API v3 client for [Laravel for Go](https://go.laravel.com): contacts, lists, tags, deals, pipelines, campaigns, automations, webhooks and users.
 
 Go port of [jeffersongoncalves/laravel-activecampaign](https://github.com/jeffersongoncalves/laravel-activecampaign). A refused call is a `*activecampaign.APIError` (the body's `message` or first error `title`, the status and the whole body); a missing required argument is a `*activecampaign.ArgumentError` and sends nothing.
